@@ -69,6 +69,7 @@ Jump right to our detailed file: [resume-tools.md](resume-tools.md)
 - Example:  
   - [NovoResume](https://novoresume.com/) – Clean, easy-to-use builder.  
   - [Overleaf CV](https://www.overleaf.com/latex/templates/tagged/cv) – Great for technical/academic resumes.
+  - [The Check](https://www.templuno.com/p/the-check.html) – Free ATS resume check: paste a resume to get an ATS-readiness score and the top fixes. _(Free, Global)_
 
 ---
 
