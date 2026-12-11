@@ -93,6 +93,7 @@ Jump right to our detailed file: [resume-tools.md](resume-tools.md)
 - [Novoresume Cover Letter Builder](https://novoresume.com/cover-letter-templates)
 - [Indeed's Email Templates](https://www.indeed.com/career-advice/career-development/job-search-email-templates)
 - [MailMentor](https://mailmentor.io/) – Get personalized outreach templates.
+- [Doc Tool Shed Cover Letter Builder](https://doctoolshed.com/cover-letter/) – Fill in a cover letter and keep an editable Word copy for the next application. _(Beginner-friendly, Global)_
 
 ---
 
