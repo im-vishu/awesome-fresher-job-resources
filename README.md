@@ -108,7 +108,6 @@ HEAD
 - [AI Dev Jobs](https://aidevboard.com/) – Specialized AI/ML engineering job board with 8,400+ listings from 580+ company ATS sources; free REST API and MCP server for programmatic search.
 - [JobList.io](https://joblist.io/) – Curated job board network spanning software engineering, data, design, product, sales, marketing, finance, HR, and cybersecurity roles.
 
-
 🔍 See the full list in [job-portals.md](job-portals.md)  
 - Features 20+ trusted portals (Indeed, Naukri, Foundit, Wellfound, Hyreinsta, more!)  
 Example from the list:  
